@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Junseo Lee 👋
 
-<!--
-**juunse0/juunse0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSc Applied Artificial Intelligence | Queen Mary University of London**
 
-Here are some ideas to get you started:
+I'm an Applied Artificial Intelligence student interested in
+machine learning, data science and computational mathematics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring the mathematical foundations of artificial
+intelligence and applying computational methods to solve
+real-world problems.
+
+## About Me
+
+- 🎓 BSc Applied Artificial Intelligence at Queen Mary University of London (2026–2029)
+- 📍 Based in London, United Kingdom
+- 📚 Currently studying machine learning, statistical modelling and linear algebra
+- 💡 Interested in developing reliable, efficient and responsible AI systems
+
+## Technical Skills
+
+| Category | Technologies |
+|----------|-------------|
+| Programming | Python |
+| Data Analysis | NumPy, Pandas |
+| Machine Learning | Scikit-learn |
+| Data Visualisation | Matplotlib |
+| Mathematics | Linear Algebra, Calculus, Probability & Statistics |
+| Development Tools | VS Code, Jupyter Notebook, GitHub |
+
+## Projects & Academic Work
+
+### AI Interview Bias Analysis
+Investigated the consistency and fairness of AI-based recruitment
+systems through controlled experiments and comparative analysis.
+
+### Customer Churn Prediction
+Explored customer behavioural data and machine learning techniques
+to predict subscription cancellations.
+
+### Mathematical Modelling
+Applied numerical and statistical methods to computational problems,
+including linear regression, random walks and Markov Chain Monte Carlo.
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Neural Networks
+- Data Science & Predictive Analytics
+- Computational Mathematics
+- AI Ethics & Fairness
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/junseo-lee-395333446/)
