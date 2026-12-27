@@ -2,86 +2,145 @@
 
 **BSc Applied Artificial Intelligence | Queen Mary University of London**
 
-I'm an Applied Artificial Intelligence student interested in machine learning,
-data science and computational mathematics.
+📍 London, United Kingdom
 
-I enjoy exploring the mathematical foundations of artificial intelligence
-and applying computational methods to solve real-world problems.
-My academic interests include predictive modelling, neural networks,
-statistical analysis and responsible AI.
+I'm an Applied Artificial Intelligence undergraduate with a particular
+interest in machine learning, data science and computational mathematics.
 
-## About Me
+I enjoy exploring how mathematical principles translate into practical
+AI systems, from developing predictive models to evaluating the
+reliability and consistency of automated decision-making.
 
-- 🎓 BSc Applied Artificial Intelligence at Queen Mary University of London (2026–2029)
-- 📍 Based in London, United Kingdom
-- 📚 Currently studying machine learning, statistical modelling and computational mathematics
-- 💡 Interested in developing reliable, efficient and responsible AI systems
-- 🌱 Continuously expanding my knowledge through academic and independent projects
+My current interests include statistical modelling, neural networks,
+predictive analytics and responsible AI.
+
+[LinkedIn](https://www.linkedin.com/in/junseo-lee-395333446/) · [GitHub](https://github.com/juunse0)
+
+---
 
 ## Technical Skills
 
 | Category | Technologies & Concepts |
 |----------|------------------------|
 | Programming | Python |
-| Data Analysis | NumPy, Pandas |
-| Machine Learning | Scikit-learn, Regression, Classification |
-| Data Visualisation | Matplotlib |
+| Data Analysis | NumPy, pandas |
+| Machine Learning | scikit-learn, Linear Regression, Logistic Regression, Decision Trees |
+| Data Visualisation | Matplotlib, SVG |
 | Model Evaluation | Cross-Validation, ROC-AUC, Precision, Recall, Brier Score |
-| Mathematics | Linear Algebra, Calculus, Probability & Statistics |
+| Mathematics | Linear Algebra, Calculus, Probability, Statistics |
 | Development Tools | Git, GitHub, VS Code, Jupyter Notebook, Conda |
+| Testing | Python unittest, Data Validation |
+
+---
 
 ## Featured Projects
 
-### ⚽ [Bundesliga Top 4 Prediction](https://github.com/juunse0/bundesliga-top4)
+### ⚽ Bundesliga Top 4 Prediction
 
-Investigating whether early-season performance can predict final
-top-four finishes in the German Bundesliga.
+**Machine Learning · Predictive Modelling · Sports Analytics**
 
-- Analysed historical football data across 10 seasons.
-- Implemented logistic regression with expanding-window validation.
-- Correctly predicted 15 out of 20 top-four places across five test seasons.
-- Achieved a mean ROC-AUC of 0.961 and a Brier Score of 0.069.
-- Compared model performance against an early-season standings baseline.
-- Examined prediction errors and model limitations.
+Can the final top four of the Bundesliga be predicted after just
+11 games?
 
-**Technologies:** Python, Pandas, Scikit-learn
+Developed a logistic regression model using historical football data
+across 10 seasons to investigate whether early-season performance
+can predict final league standings.
+
+- Applied expanding-window validation across five test seasons.
+- Correctly predicted 15 out of 20 top-four places.
+- Achieved a mean ROC-AUC of 0.961 and a Brier score of 0.069.
+- Compared predictions against the matchday 11 standings baseline.
+- Identified prediction errors and limitations in model performance.
+
+**Key finding**  
+The model correctly identified one additional top-four team compared
+with the early-season standings baseline across five test seasons.
+
+**Technologies**  
+Python · pandas · scikit-learn
 
 [View Project →](https://github.com/juunse0/bundesliga-top4)
 
 ---
 
-### 📊 [Customer Churn Prediction](https://github.com/juunse0/customer-churn-prediction)
+### 📊 Customer Churn Prediction
 
-Predicting streaming subscription cancellations and identifying
-customers at risk of churn under a limited outreach budget.
+**Classification · Data Science · Predictive Analytics**
+
+If a streaming service can contact only 20% of its subscribers,
+which customers should it prioritise?
+
+Developed a classification pipeline to predict subscription
+cancellations and evaluate customer targeting strategies under
+a limited outreach budget.
 
 - Analysed a synthetic dataset of 500 streaming customers.
-- Compared Logistic Regression and Decision Tree classifiers.
-- Applied stratified 5-fold cross-validation.
-- Implemented preprocessing pipelines to prevent data leakage.
-- Achieved 65% precision when targeting the highest-risk 20% of customers.
-- Identified approximately 2.07 times as many cancellations as random selection.
-- Evaluated performance using ROC-AUC, Average Precision and Brier Score.
+- Compared logistic regression and decision tree classifiers.
+- Applied stratified five-fold cross-validation.
+- Implemented preprocessing pipelines to reduce data leakage.
+- Evaluated performance using ROC-AUC, average precision and Brier score.
 
-**Technologies:** Python, NumPy, Pandas, Scikit-learn, Matplotlib
+**Key finding**  
+The model achieved 65% precision among the highest-risk 20% of
+customers, identifying approximately 2.07 times as many cancellations
+as expected from random selection.
+
+**Technologies**  
+Python · NumPy · pandas · scikit-learn · Matplotlib
 
 [View Project →](https://github.com/juunse0/customer-churn-prediction)
 
+---
+
+### 🤖 AI Interview Scoring Audit
+
+**Responsible AI · Experimental Design · Statistical Analysis**
+
+How consistently does an AI interviewer evaluate the same answer?
+
+Analysed the reliability of automated interview scoring using
+experimental data collected through a university group project.
+
+- Analysed 20 recorded evaluations across four answer variants.
+- Examined scoring variability across repeated evaluations.
+- Investigated how changes in wording and content affected scores.
+- Compared individual scoring criteria and overall performance.
+- Conducted sensitivity checks on potentially duplicated observations.
+- Developed automated tests to validate the analysis.
+
+**Key finding**  
+The same answer received scores ranging from 34 to 38 out of 100.
+The average difference between repeated evaluations was two points,
+equal to the change in mean score observed after reversing a policy
+commitment.
+
+The findings highlight the importance of repeated evaluation when
+assessing the reliability of automated decision-making systems.
+
+**Technologies**  
+Python · Statistical Analysis · SVG · unittest
+
+*University group project — repository currently private.*
+
+---
+
 ## Academic Work
 
-### AI Interview Bias Analysis
+### Neural Networks & Backpropagation
 
-Investigated the consistency and fairness of AI-based recruitment
-systems through controlled experiments and comparative analysis.
+Explored the mathematical foundations of neural networks, focusing
+on how calculus enables models to learn through gradient-based
+optimisation.
 
-- Examined the impact of demographic information on AI-generated evaluations.
-- Investigated scoring variability across repeated responses.
-- Explored potential sources of algorithmic bias and ethical concerns.
+- Chain rule and partial differentiation
+- Forward propagation and backpropagation
+- Gradient descent and loss minimisation
+- Activation functions and non-linearity
 
 ### Mathematical Modelling & Computational Methods
 
-Explored mathematical and statistical techniques through Python-based
-computational exercises.
+Applied mathematical and statistical techniques through
+Python-based computational exercises.
 
 - Linear and multiple regression
 - Numerical methods and optimisation
@@ -89,36 +148,45 @@ computational exercises.
 - Random walks and probability distributions
 - Markov Chain Monte Carlo (MCMC)
 
-### Neural Networks & Backpropagation
+### AI Ethics & Algorithmic Fairness
 
-Studied the mathematical principles underlying neural networks,
-with particular emphasis on the relationship between calculus
-and machine learning.
+Explored the ethical implications of artificial intelligence
+in automated recruitment and decision-making.
 
-- Chain rule and partial differentiation
-- Forward propagation and backpropagation
-- Gradient descent and loss minimisation
-- Activation functions and non-linearity
+- Algorithmic bias and fairness
+- Reliability of AI-generated evaluations
+- Experimental design and controlled comparisons
+- Limitations of automated assessment systems
 
-## Areas of Interest
+---
 
-- Artificial Intelligence & Machine Learning
-- Deep Learning & Neural Networks
-- Data Science & Predictive Analytics
-- Computational Mathematics
-- Statistical Modelling & Optimisation
-- AI Ethics & Algorithmic Fairness
+## Currently Learning
+
+- Deep learning and neural network architectures
+- Statistical modelling and probability theory
+- Mathematical optimisation
+- Machine learning model evaluation
+- Responsible and interpretable AI
+
+---
 
 ## Education
 
 **Queen Mary University of London**  
 BSc Applied Artificial Intelligence  
-2026 – 2029 (Expected)
+2026 – 2029 (Expected)  
+London, United Kingdom
 
 **Royal Holloway International Study Centre**  
 International Foundation Year – Sciences  
-2025 – 2026
+2025 – 2026  
+Egham, United Kingdom
+
+---
 
 ## Connect with Me
+
+I'm interested in opportunities to apply machine learning,
+data science and computational mathematics to practical problems.
 
 [LinkedIn](https://www.linkedin.com/in/junseo-lee-395333446/) · [GitHub](https://github.com/juunse0)
