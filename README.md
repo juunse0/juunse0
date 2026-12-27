@@ -29,6 +29,33 @@ real-world problems.
 
 ## Projects & Academic Work
 
+## Featured Projects
+
+### [Bundesliga Top 4 Prediction](https://github.com/juunse0/bundesliga-top4)
+
+A machine learning project investigating whether early-season
+performance can predict final top-four finishes in the Bundesliga.
+
+- Analysed 10 seasons of historical football data.
+- Implemented logistic regression with time-based validation.
+- Correctly predicted 15 out of 20 top-four places across five test seasons.
+- Evaluated model performance using ROC-AUC and Brier Score.
+
+**Technologies:** Python, Pandas, Scikit-learn
+
+## Academic Work
+
+### AI Interview Bias Analysis
+Investigated the consistency and fairness of AI-based recruitment
+systems through controlled experiments and comparative analysis.
+
+### Customer Churn Prediction
+Explored customer behavioural data and machine learning techniques
+to predict subscription cancellations.
+
+### Mathematical Modelling
+Explored numerical and statistical methods, including linear
+regression, random walks and Markov Chain Monte Carlo.
 ### AI Interview Bias Analysis
 Investigated the consistency and fairness of AI-based recruitment
 systems through controlled experiments and comparative analysis.
